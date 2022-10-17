@@ -1,3 +1,3 @@
-[# Welcome to the Airbvb wiki!]
+[Welcome to the Airbvb wiki!]
 
-[#Database schema](https://github.com/iffy713/Airbvb/wiki/Database-Schema)
+[Database schema](https://github.com/iffy713/Airbvb/wiki/Database-Schema)
