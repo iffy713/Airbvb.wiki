@@ -1,9 +1,5 @@
 # Airbvb
 
-## Database Schema Design
-
-![DATA SCHEMA](../images/Airbnb.png)
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
